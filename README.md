@@ -9,12 +9,12 @@ update -NoReboot      # nie automatisch neu starten
 ```
 ## Lizenz
 
-Copyright (c) 2026 Nico Mazenauer ([niramze](https://github.com/niramze)).
+Copyright (c) 2026 Nico Mazenauer ([niramaze](https://github.com/niramaze)).
 
 Freigegeben unter der **PolyForm Noncommercial License 1.0.0** ([LICENSE.md](LICENSE.md)):
 
 - Forken und verwenden ist frei erlaubt.
-- Namensnennung mit Verweis auf dieses Repository ist Pflicht: https://github.com/niramze/update-everything
+- Namensnennung mit Verweis auf dieses Repository ist Pflicht: https://github.com/niramaze/update-everything
 - Keine kommerzielle Nutzung.
 
 Die Datei [NOTICE](NOTICE) muss bei jeder Weitergabe mitgegeben werden.
