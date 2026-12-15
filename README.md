@@ -9,7 +9,7 @@ update -NoReboot      # nie automatisch neu starten
 ```
 ## Lizenz
 
-Copyright (c) 2026 Nico Mazenauer ([niramaze](https://github.com/niramaze)).
+Copyright (c) 2026 [niramaze](https://github.com/niramaze).
 
 Freigegeben unter der **PolyForm Noncommercial License 1.0.0** ([LICENSE.md](LICENSE.md)):
 
